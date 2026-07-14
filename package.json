@@ -1,0 +1,17 @@
+{
+  "name": "base-gas-pending-monitor",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript tool to monitor live gas prices and pending txs on Base Network.",
+  "main": "dist/monitor.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/monitor.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
